@@ -128,7 +128,7 @@ function render(): void {
     <header class="site-header">
       <div class="header-inner">
         <div class="header-brand">
-          <a class="header-back" href="https://suimaire.github.io/">← HAFS 수업 자료실</a>
+          <a class="header-back" href="https://suimaire.github.io/">← 수업 자료실</a>
           <a class="brand" href="#home" aria-label="아미노산 트레이너 홈">
             <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
             <span>AMINO ACID TRAINER</span>
@@ -151,7 +151,7 @@ function render(): void {
     </header>
     ${
       storageUnavailable
-        ? '<div class="storage-notice" role="status">이 브라우저에서는 학습 기록을 저장할 수 없습니다. 현재 세션의 학습은 계속할 수 있습니다.</div>'
+        ? '<div class="storage-notice" role="status">지금은 기록을 저장할 수 없어요. 학습은 계속할 수 있어요. 기록을 남기려면 브라우저에서 이 사이트의 데이터 저장을 허용해 주세요.</div>'
         : ''
     }
     <main id="main-content" tabindex="-1">
@@ -160,7 +160,7 @@ function render(): void {
     <footer class="site-footer">
       <div class="scientific-note">
         <span class="eyebrow">SCIENTIFIC NOTE</span>
-        <p>구조 비교와 암기를 쉽게 하기 위해 기본 구조식은 비이온화 형태를 중심으로 표시합니다. 실제 수용액에서는 pH와 각 작용기의 pKa에 따라 전하 상태가 달라질 수 있습니다.</p>
+        <p>구조 비교와 암기를 쉽게 하기 위해 기본 구조식은 비이온화 형태를 중심으로 표시해요. 실제 수용액에서는 pH와 각 작용기의 pKa에 따라 전하 상태가 달라질 수 있어요.</p>
       </div>
       <div class="footer-bottom">
         <span>Standard proteinogenic amino acids | 20</span>
@@ -206,7 +206,7 @@ function renderHome(): string {
       <div class="hero-copy">
         <span class="eyebrow">AMINO ACID TRAINER</span>
         <h1 id="home-title">Amino Acids,<br aria-hidden="true" /> by Heart.</h1>
-        <p class="hero-lead">구조식, 이름, 3-letter, 1-letter를<br /> 서로 연결해 익혀 보세요.</p>
+        <p class="hero-lead">구조식만 보고 아미노산 이름과<br /> 3글자, 1글자 약어를 떠올려 보세요.</p>
         <div class="hero-actions">
           <a class="button button--primary" href="#flashcards">플래시카드 시작</a>
           <a class="button button--secondary" href="#quiz">퀴즈 시작</a>
@@ -231,19 +231,19 @@ function renderHome(): string {
         <a class="route-card" href="#overview">
           <span class="route-number">01</span>
           <h3>전체 보기</h3>
-          <p>구조와 코드를 한눈에 비교하고 분류별로 살펴봅니다.</p>
+          <p>구조와 코드를 한눈에 비교하고 분류별로 살펴봐요.</p>
           <span class="route-arrow" aria-hidden="true">→</span>
         </a>
         <a class="route-card route-card--accent" href="#flashcards">
           <span class="route-number">02</span>
           <h3>플래시카드</h3>
-          <p>20종을 무작위 순서로 한 번씩 보고 기억을 점검합니다.</p>
+          <p>20종을 무작위 순서로 한 번씩 보고 기억을 점검해요.</p>
           <span class="route-arrow" aria-hidden="true">→</span>
         </a>
         <a class="route-card" href="#quiz">
           <span class="route-number">03</span>
           <h3>퀴즈</h3>
-          <p>7가지 연결 유형과 종합 문제로 실력을 확인합니다.</p>
+          <p>7가지 연결 유형과 종합 문제로 실력을 확인해요.</p>
           <span class="route-arrow" aria-hidden="true">→</span>
         </a>
       </div>
@@ -263,7 +263,7 @@ function renderOverview(): string {
       <div class="page-title-row">
         <div>
           <h1>아미노산 전체 보기</h1>
-          <p>카드를 선택하면 곁사슬의 핵심 특징을 더 크게 확인할 수 있습니다.</p>
+          <p>카드를 누르면 구조식을 크게 보고 곁사슬의 특징을 살펴볼 수 있어요.</p>
         </div>
         <span class="result-count" aria-live="polite">${filtered.length} / 20</span>
       </div>
@@ -277,7 +277,7 @@ function renderOverview(): string {
     </section>
     <section class="page-shell classification-caveat">
       <span class="eyebrow">CLASSIFICATION NOTE</span>
-      <p>이 분류는 암기를 돕기 위한 대표 분류입니다. 예를 들어 Tyrosine은 방향족 고리와 페놀성 OH를 함께 가지므로, 각 범주가 모든 물리화학적 성질을 완전히 나누는 것은 아닙니다.</p>
+      <p>이 분류는 암기를 돕기 위한 대표 분류예요. 예를 들어 Tyrosine은 방향족 고리와 페놀성 OH를 함께 가지므로, 각 범주가 모든 물리화학적 성질을 완전히 나누는 것은 아니에요.</p>
     </section>
   `;
 }
@@ -301,14 +301,14 @@ function renderProperties(): string {
       <section class="properties-structure-reference" aria-labelledby="properties-structure-title">
         <div class="properties-structure-heading">
           <h2 id="properties-structure-title" class="eyebrow">STRUCTURAL REFERENCE</h2>
-          <a href="${import.meta.env.BASE_URL}assets/amino_acids_reference.svg" target="_blank" rel="noopener noreferrer" aria-label="구조 레퍼런스 크게 보기 (새 탭)">크게 보기 <span aria-hidden="true">↗</span></a>
+          <a href="${import.meta.env.BASE_URL}assets/amino_acids_reference.svg" target="_blank" rel="noopener noreferrer" aria-label="구조 비교표 크게 보기 (새 탭)">크게 보기 <span aria-hidden="true">↗</span></a>
         </div>
         <figure>
-          <div class="properties-structure-scroll" role="region" aria-label="20종 아미노산 구조 레퍼런스, 좁은 화면에서 가로 스크롤 가능" aria-describedby="properties-structure-caption" tabindex="0">
+          <div class="properties-structure-scroll" role="region" aria-label="20종 아미노산 구조 비교표, 좁은 화면에서 가로 스크롤 가능" aria-describedby="properties-structure-caption" tabindex="0">
             <img src="${import.meta.env.BASE_URL}assets/amino_acids_reference.svg" width="1800" height="1340" alt="20종 단백질 구성 아미노산의 구조와 R기 분류" />
           </div>
           <figcaption id="properties-structure-caption" class="properties-structure-caption">
-            <span>20종 아미노산의 공통 골격과 서로 다른 R기를 비교한 구조 레퍼런스입니다.</span>
+            <span>20종 아미노산의 공통 골격과 서로 다른 R기를 비교한 구조 비교표예요.</span>
             <span class="properties-structure-scroll-hint">구조표를 좌우로 스크롤하세요 <span aria-hidden="true">↔</span></span>
           </figcaption>
         </figure>
@@ -322,8 +322,8 @@ function renderProperties(): string {
         </div>
         <label class="properties-search" for="properties-search">
           <span>이름·약어 검색</span>
-          <input id="properties-search" type="search" value="${escapeHtml(propertiesSearch)}" placeholder="아미노산 이름, 3-letter, 1-letter 검색..." autocomplete="off" spellcheck="false" aria-controls="properties-table" aria-describedby="properties-search-hint" />
-          <small id="properties-search-hint">영문·한글 이름 또는 약어로 검색하세요. 영문 한 글자는 1-letter code로 찾습니다.</small>
+          <input id="properties-search" type="search" value="${escapeHtml(propertiesSearch)}" placeholder="이름이나 약어로 찾기" autocomplete="off" spellcheck="false" aria-controls="properties-table" aria-describedby="properties-search-hint" />
+          <small id="properties-search-hint">한글 이름, 영문 이름, 약어로 찾아보세요. 영문자 1개를 입력하면 1글자 약어로 검색해요.</small>
         </label>
       </div>
     </section>
@@ -348,8 +348,8 @@ function renderProperties(): string {
       <aside class="properties-notes" aria-labelledby="properties-notes-title">
         <h2 id="properties-notes-title" class="eyebrow">REFERENCE NOTES</h2>
         <dl>
-          <div><dt>M<sub>r</sub> · pKa · pI</dt><dd>M<sub>r</sub>은 상대 분자량(무차원)입니다. pKa 값과 pI는 자유 아미노산의 대표 참고값 및 등전점입니다. 실제 단백질 내부에서는 주변 미세환경에 의해 pKa가 달라질 수 있습니다. pK<sub>R</sub>의 —는 이 표에 곁사슬 pKa 값이 없음을 뜻합니다.</dd></div>
-          <div><dt>Hydropathy</dt><dd>Kyte–Doolittle scale입니다. 양수일수록 상대적으로 소수성(hydrophobic), 음수일수록 상대적으로 친수성(hydrophilic)인 경향을 나타냅니다. 이 값들은 연속적인 물리화학적 척도이며, 단순한 소수성·친수성 이진 분류와 동일하지 않습니다.</dd></div>
+          <div><dt>M<sub>r</sub> · pKa · pI</dt><dd>M<sub>r</sub>은 상대 분자량으로, 단위가 없어요. pKa 값과 pI는 자유 아미노산의 대표 참고값 및 등전점이에요. 실제 단백질 내부에서는 주변 미세환경에 의해 pKa가 달라질 수 있어요. pK<sub>R</sub>의 —는 이 표에 곁사슬 pKa 값이 없음을 뜻해요.</dd></div>
+          <div><dt>Hydropathy</dt><dd>Kyte–Doolittle 척도예요. 양수일수록 상대적으로 소수성(hydrophobic), 음수일수록 상대적으로 친수성(hydrophilic)인 경향을 나타내요. 이 값들은 연속적인 물리화학적 척도이며, 단순한 소수성·친수성 이진 분류와 동일하지 않아요.</dd></div>
         </dl>
       </aside>
     </section>
@@ -357,7 +357,7 @@ function renderProperties(): string {
 }
 
 function renderPropertyBodies(acids: readonly AminoAcidProperty[]): string {
-  if (acids.length === 0) return '<tbody><tr><td colspan="9" class="properties-empty"><span>일치하는 아미노산이 없습니다. 검색어 또는 분류를 바꿔 보세요.</span></td></tr></tbody>';
+  if (acids.length === 0) return '<tbody><tr><td colspan="9" class="properties-empty"><span>찾는 아미노산이 없어요. 이름이나 약어를 확인하거나 분류를 바꿔 보세요.</span></td></tr></tbody>';
   return CATEGORY_IDS.map((category) => {
     const rows = acids.filter((acid) => acid.category === category);
     if (rows.length === 0) return '';
@@ -411,8 +411,8 @@ function renderFlashcards(): string {
         <div class="section-heading">
           <span class="eyebrow">FLASHCARDS</span>
           <h1>무엇을 보고 맞힐까요?</h1>
-          <p>20종을 한 번씩 학습합니다. <b>이름·3-letter</b> 모드에서는 구조식 4개 중 정답을 고르고,
-            구조식·1-letter 단서 모드에서는 답을 확인한 뒤 스스로 기억 정도를 평가하세요.</p>
+          <p>20종을 한 번씩 학습해요. <b>이름이나 3글자 약어</b>가 나오면 구조식 4개 중 1개를 골라 보세요.
+            구조식이나 1글자 약어가 나오면 답을 떠올려 보세요. 답을 확인한 뒤 얼마나 기억했는지 표시해 주세요.</p>
         </div>
         <div class="study-setup">
           <fieldset class="segmented-fieldset">
@@ -425,7 +425,7 @@ function renderFlashcards(): string {
                 </label>
               `).join('')}
           </fieldset>
-          <button class="button button--primary button--wide" data-action="start-flash">20장 학습 시작</button>
+          <button class="button button--primary button--wide" data-action="start-flash">카드 20장 풀기</button>
           <p class="shortcut-note">${isStructureChoiceCue(flashCue)
             ? '<kbd>1</kbd>–<kbd>4</kbd> 구조 선택 <span aria-hidden="true">|</span> <kbd>Space</kbd> 다음 카드'
             : '<kbd>Space</kbd> 답 보기 <span aria-hidden="true">|</span> <kbd>1</kbd> 몰랐음 <span aria-hidden="true">|</span> <kbd>2</kbd> 헷갈림 <span aria-hidden="true">|</span> <kbd>3</kbd> 알았음'}</p>
@@ -439,10 +439,10 @@ function renderFlashcards(): string {
       <section class="page-shell completion-panel">
         <span class="eyebrow">SESSION COMPLETE</span>
         <strong class="completion-score">20<small>/20</small></strong>
-        <h1>한 바퀴를 마쳤습니다.</h1>
-        <p>학습 결과는 기존 암기 현황에 반영되었습니다.</p>
+        <h1>카드 20장을 모두 봤어요.</h1>
+        <p>암기 현황에서 달라진 단계를 확인해 보세요.</p>
         <div class="button-row">
-          <button class="button button--primary" data-action="restart-flash">다시 섞어 학습</button>
+          <button class="button button--primary" data-action="restart-flash">섞어서 다시 풀기</button>
           <a class="button button--secondary" href="#mastery">암기 현황 보기</a>
         </div>
       </section>
@@ -489,7 +489,7 @@ function renderFlashcards(): string {
       </article>
       ${structureChoiceMode
         ? `<p class="shortcut-note shortcut-note--center">${flashSession.revealed
-            ? '<kbd>Space</kbd>를 눌러 다음 카드로 넘어갈 수 있습니다.'
+            ? '<kbd>Space</kbd>를 눌러 다음 카드로 넘어갈 수 있어요.'
             : '<kbd>1</kbd>–<kbd>4</kbd>를 누르거나 구조식을 클릭해 선택하세요.'}</p>`
         : flashSession.revealed
           ? `
@@ -502,7 +502,7 @@ function renderFlashcards(): string {
                 </div>
               </div>
             `
-          : '<p class="shortcut-note shortcut-note--center"><kbd>Space</kbd>를 눌러 답을 확인할 수 있습니다.</p>'}
+          : '<p class="shortcut-note shortcut-note--center"><kbd>Space</kbd>를 눌러 답을 확인할 수 있어요.</p>'}
     </section>
   `;
 }
@@ -533,13 +533,13 @@ function renderFlashStructureChoices(
     `;
   }).join('');
   return `
-    <p class="flash-structure-instruction">위 ${flashCue === 'threeLetter' ? '3-letter 표기' : '이름'}에 해당하는 아미노산의 구조식을 고르세요.</p>
+    <p class="flash-structure-instruction">위 ${flashCue === 'threeLetter' ? '3글자 약어' : '이름'}에 해당하는 아미노산의 구조식을 고르세요.</p>
     <div class="flash-structure-grid" role="group" aria-label="구조식 4개 중 하나 선택">
       ${optionMarkup}
     </div>
     ${answered ? `
       <div class="flash-choice-feedback ${isCorrect ? 'is-correct' : 'is-incorrect'}" role="status" aria-live="polite">
-        <strong>${isCorrect ? '정답입니다!' : '오답입니다.'}</strong>
+        <strong>${isCorrect ? '맞았어요!' : '정답과 곁사슬을 비교해 보세요.'}</strong>
         ${!isCorrect && chosen ? `<p>선택한 구조: ${escapeHtml(chosen.name)} (${chosen.threeLetter})</p>` : ''}
         <p>정답: ${escapeHtml(acid.name)} (${acid.threeLetter} / ${acid.oneLetter})</p>
         <p><b>곁사슬(R기)</b> ${escapeHtml(acid.sideChain)} · ${escapeHtml(acid.note)}</p>
@@ -615,8 +615,8 @@ function renderQuizSetup(): string {
     <section class="page-shell study-shell">
       <div class="section-heading">
         <span class="eyebrow">QUIZ</span>
-        <h1>연결 유형을 선택하세요.</h1>
-        <p>각 문항을 제출하면 정답과 구조식을 바로 확인할 수 있습니다.</p>
+        <h1>무엇을 보고 무엇을 맞힐까요?</h1>
+        <p>답을 내면 정답과 구조식을 바로 볼 수 있어요.</p>
       </div>
       <form class="quiz-setup" data-form="quiz-setup">
         <label>문제 유형
@@ -645,8 +645,8 @@ function quizPrompt(mode: QuizQuestion['mode']): string {
   if (mode === 'structure-name-written') return '아미노산의 영문 이름을 직접 입력하세요.';
   if (mode.endsWith('-structure')) return '해당 아미노산의 구조식을 고르세요.';
   if (mode.endsWith('-name')) return '정확한 영문 이름을 고르세요.';
-  if (mode.endsWith('-three')) return '3-letter code를 입력하세요.';
-  return '1-letter code를 입력하세요.';
+  if (mode.endsWith('-three')) return '영문 3글자 약어를 써 주세요.';
+  return '영문 1글자 약어를 써 주세요.';
 }
 
 function renderQuizCue(question: QuizQuestion): string {
@@ -700,7 +700,7 @@ function renderQuizAnswerForm(question: QuizQuestion): string {
             )
             .join('')}
         </div>
-        <button class="button button--primary" type="submit">정답 제출</button>
+        <button class="button button--primary" type="submit">답 확인하기</button>
       </form>
     `;
   }
@@ -711,9 +711,9 @@ function renderQuizAnswerForm(question: QuizQuestion): string {
       <label for="quiz-answer">${nameAnswer ? '영문 이름' : '정답'}</label>
       <div>
         <input id="quiz-answer" name="answer" type="text" maxlength="${maxLength}" autocomplete="off" autocorrect="off" autocapitalize="${nameAnswer ? 'off' : 'characters'}" spellcheck="false" required autofocus />
-        <button class="button button--primary" type="submit">정답 제출</button>
+        <button class="button button--primary" type="submit">답 확인하기</button>
       </div>
-      <p>${nameAnswer ? '영문 이름 전체를 입력하세요. 대소문자와 앞뒤 공백은 구분하지 않습니다.' : '대소문자는 구분하지 않습니다.'}</p>
+      <p>${nameAnswer ? '영문 이름 전체를 입력하세요. 대소문자와 앞뒤 공백은 구분하지 않아요.' : '대소문자는 구분하지 않아요.'}</p>
     </form>
   `;
 }
@@ -755,12 +755,12 @@ function renderQuizResult(session: QuizSession): string {
       <span class="eyebrow">QUIZ COMPLETE</span>
       <strong class="completion-score">${session.score}<small>/ ${total}</small></strong>
       <h1>${percent}%</h1>
-      <p>${percent === 100 ? '20종의 연결을 정확히 기억하고 있습니다.' : '틀린 항목을 확인하고 한 번 더 도전해 보세요.'}</p>
+      <p>${percent === 100 ? '이번 퀴즈를 모두 맞혔어요.' : '헷갈린 아미노산의 구조식을 살펴보고 다시 풀어 보세요.'}</p>
       ${
         mistakeIds.length > 0
           ? `
               <div class="mistake-list">
-                <h2>틀린 아미노산</h2>
+                <h2>다시 볼 아미노산</h2>
                 <ul>
                   ${mistakeIds
                     .map((id) => AMINO_ACID_BY_ID.get(id))
@@ -770,10 +770,10 @@ function renderQuizResult(session: QuizSession): string {
                 </ul>
               </div>
             `
-          : '<div class="perfect-note">모든 문항을 맞혔습니다.</div>'
+          : '<div class="perfect-note">모든 문항을 맞혔어요.</div>'
       }
       <div class="button-row">
-        <button class="button button--primary" data-action="retry-quiz">같은 설정으로 다시</button>
+        <button class="button button--primary" data-action="retry-quiz">같은 설정으로 다시 풀기</button>
         <button class="button button--secondary" type="button" data-action="exit-quiz">다른 유형 선택</button>
         <a class="button button--secondary" href="#mastery">암기 현황 보기</a>
       </div>
@@ -789,7 +789,7 @@ function renderMastery(): string {
       <div class="page-title-row">
         <div>
           <h1>암기 현황</h1>
-          <p>플래시카드 자기평가와 퀴즈 결과가 0–3단계로 반영됩니다.</p>
+          <p>카드에 표시한 기억 정도와 퀴즈 결과에 따라 암기 단계가 0~3 사이에서 바뀌어요.</p>
         </div>
         <div class="mastery-total"><strong>${learned}</strong><span>/ 20 MASTERED</span></div>
       </div>
@@ -801,8 +801,8 @@ function renderMastery(): string {
       ${AMINO_ACIDS.map((acid) => renderMasteryRow(acid)).join('')}
     </section>
     <section class="page-shell reset-section">
-      <div><h2>처음부터 다시 시작</h2><p>이 기기에 저장된 모든 암기 단계를 0으로 되돌립니다.</p></div>
-      <button class="button button--danger" data-action="open-reset">학습 기록 초기화</button>
+      <div><h2>처음부터 다시 시작</h2><p>이 브라우저에 저장한 암기 단계를 모두 0으로 되돌려요.</p></div>
+      <button class="button button--danger" data-action="open-reset">암기 단계 되돌리기</button>
     </section>
   `;
 }
@@ -849,11 +849,11 @@ function renderResetDialog(): string {
   return `
     <dialog id="reset-dialog" class="confirm-dialog" aria-labelledby="reset-title">
       <span class="eyebrow">RESET PROGRESS</span>
-      <h2 id="reset-title">학습 기록을 초기화할까요?</h2>
-      <p>20종의 암기 단계가 모두 0으로 돌아갑니다. 이 작업은 되돌릴 수 없습니다.</p>
+      <h2 id="reset-title">아미노산 20종의 암기 단계를 모두 0으로 되돌릴까요?</h2>
+      <p>이전 단계는 복구할 수 없어요.</p>
       <div class="button-row">
         <button class="button button--secondary" data-action="cancel-reset">취소</button>
-        <button class="button button--danger" data-action="confirm-reset">초기화</button>
+        <button class="button button--danger" data-action="confirm-reset">모두 0으로 되돌리기</button>
       </div>
     </dialog>
   `;
